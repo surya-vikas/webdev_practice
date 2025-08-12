@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+        margin: 0px;
+        padding: 0px;
+    }
+
+    .box{
+        height : 400px;
+        width: 400px;
+        background-color: aqua;
+        justify-content: center;
+        align-items: center;
+        margin : 10px;
+        justify-content: center; 
+       align-items: center;     
+    }
+
+    .box {
+      width: 500px;
+      height: 300px;
+      background: rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(28px);
+      -webkit-backdrop-filter: blur(28px);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+        inset 0 0 18px 9px rgba(255, 255, 255, 0.9);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .box::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.8),
+        transparent
+      );
+    }
+
+    .box::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 1px;
+      height: 100%;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.8),
+        transparent,
+        rgba(255, 255, 255, 0.3)
+      );
+    }
+
+    .login{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url(image.jpg);
+        background-size: cover;
+        height: 100dvh;
+    }
+
+    .details {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;   
+        gap: 15px;               
+        padding: 25px;
+    }
+
+    .badge {
+        font-size: 16px;
+        padding: 10px 20px;
+        border-radius: 25px;
+        border: none;
+        outline: none;
+        width: 80%; 
+        box-sizing: border-box;
+    }
+
+    .roe{
+        display: flex;
+        gap : 70px;
+    }
+
+    .cls1 {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    flex-direction: row;
+    }
+
+    .cls2 {
+        background-color: red;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    flex-direction: row;
+
+    }
+
+    </style>
+  </head>
+  <body>
+    <div class="login">
+      <div class="box">
+          <h1 align="center">Login page</h1>
+          <form>
+            <div class="details">
+                <input class="badge" type="email" name="email" id="email" placeholder="Enter login id">
+                <input class="badge" type="password" name="password" id="password" placeholder="Enter your password">
+                
+                <div class="roe">
+                <input class="cls1" type="button" value="Submit">
+                <input class="cls2" type="button" value="Reset">
+                </div>
+              </div>
+          </form>
+      </div>
+    </div>
+  </body>
+</html>
